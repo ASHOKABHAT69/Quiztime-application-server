@@ -5,7 +5,7 @@ import com.example.domain.repository.QuizQuestionRepositoryInterface
 import com.mongodb.kotlin.client.coroutine.MongoDatabase
 
 class QuizQuestionInterfaceImplementation(
-    mongoDatabase: MongoDatabase
+    mongoDatabase : MongoDatabase
 ) : QuizQuestionRepositoryInterface {
 
     val questionCollection=mongoDatabase
